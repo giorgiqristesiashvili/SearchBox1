@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #040918 0%, #091540 100%);
+    min-height: 100vh;
+}
+
+.container {
+    margin: 50px 100px;
+    position: relative;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsl(225, 23%, 24%);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.head .search-item {
+    width: 800px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: transparent;
+    padding: 0 20px;
+    border: 1px solid gray;
+    color: white;
+}
+
+.bright {
+    background-color: hsl(226, 11%, 37%);
+    padding: 10px ;
+    border-radius: 10px;
+}
+
+.active {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 60px 0;
+}
+
+.active h1 {
+    color: hsl(200, 60%, 99%);
+}
+
+.button .btn1{
+    background-color: hsl(225, 23%, 24%);
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 8px;
+    color:  hsl(200, 60%, 99%);
+    margin: 0 5px;
+}
+
+.button #btn1 {
+    font-size: 20px;
+    background-color: hsl(3, 71%, 56%);
+    border: none;
+    padding: 7px;
+    border-radius: 20px;
+}
+
+
+.product-list {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+}
+
+.product {
+    background-color:hsl(226, 25%, 17%);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.product.white{
+    background-color: white;
+}
+
+.dev{
+    display: flex;
+    gap: 20px;
+
+}
+
+.dev h2 {
+    color: white;
+}
+
+.twin {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 10px;
+}
+
+.dev p {
+    color: hsl(224, 10%, 44%);
+}
+
+.move {
+    margin-top: 50px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-height: 30px;
+}
+
+.move button {
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    background-color: hsl(225, 12%, 20%);
+    cursor: pointer;
+}
+
+.switch {
+    width: 40px;
+    height: 20px;
+    background-color: hsl(3, 86%, 64%);
+    border-radius: 20px;
+    position: relative;
+}
+
+
+
+.switch::before{
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    top: 10px;
+    background-color: rgb(253, 252, 252);
+    border-radius: 50%;
+    transform: translateY(-50%);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.switch.active::before{
+    left: calc(50%);
+}
+
+.black {
+    background-color: rgba(7, 7, 7, 0.336);
+}

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="head">
+            <img src="./images/logo.svg" alt="">
+            <input type="text" placeholder="search"
+            class="search-item" id="search-item" onkeyup="search()">
+            <div class="bright">
+                <img src="./images/icon-sun.svg" alt="">
+            </div>
+        </div>
+        <div class="active">
+            <div>
+                <h1>Extension List</h1>
+            </div>
+            <div class="button">
+                <button id="btn1">All</button>
+                <button class="btn1">Active</button>
+                <button class="btn1">Inactive</button>
+            </div>
+        </div>
+
+        <div class="product-list">
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-devlens.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>DevLens</h2>
+                        </div>
+                        <div>
+                            <p>Quickly inspect page layouts and visualize
+                                element boundariaes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-style-spy.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>StyleSpy</h2>
+                        </div>
+                        <div>
+                            <p>Instantly analyze and copy CSS from any webpage element.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-speed-boost.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>SpeedBoost</h2>
+                        </div>
+                        <div>
+                            <p>Optimizes browers resource usage to accelate page loading.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                      
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-json-wizard.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>JSONWizard</h2>
+                        </div>
+                        <div>
+                            <p>Formats, validates, and prettifies JSON responses in-prowers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                     
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-tab-master-pro.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>TabMaster Pro</h2>
+                        </div>
+                        <div>
+                            <p>Organizes browers tabs into groups and sessions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-viewport-buddy.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>ViewportBuddy</h2>
+                        </div>
+                        <div>
+                            <p>Simulates various screen resolutions directly within the brower.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-markup-notes.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>Markup Notes</h2>
+                        </div>
+                        <div>
+                            <p>Enables annotation and notes directly onto wepages for collaborative
+                                debugging.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                 
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-grid-guides.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>GridGuides</h2>
+                        </div>
+                        <div>
+                            <p>Overlay customizable grids and alignment guides on any webpage.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                     
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-palette-picker.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>Palette Picker</h2>
+                        </div>
+                        <div>
+                            <p>Instantly extracts color paletters from any webpage
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                    
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-link-checker.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>LinkChecker</h2>
+                        </div>
+                        <div>
+                            <p>Scans and highlights broken links on any page
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                      
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-dom-snapshot.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>DOM Snapshot</h2>
+                        </div>
+                        <div>
+                            <p>Capture and export DOM structures quickly
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="dev">
+                    <div>
+                        <img src="./images/logo-console-plus.svg" alt="">
+                    </div>
+                    <div class="twin">
+                        <div>
+                            <h2>ConsolePlus</h2>
+                        </div>
+                        <div>
+                            <p>Enhanced developer console with 
+                                advanced filtering and logging.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="move">
+                    <button>Remove</button>
+
+                    <div class="switch">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
